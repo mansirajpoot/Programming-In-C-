@@ -1,0 +1,15 @@
+*.exe
+*.out
+*.obj
+*.o
+*.dat
+info.txt
+sample.txt
+source.txt
+destination.txt
+data.txt
+input.txt
+output.txt
+text.txt
+numbers.txt
+students.txt
