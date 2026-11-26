@@ -56,3 +56,53 @@
 | Day 24 | Q048 | Nested Loops without Arrays/Strings | [Write a program to print the following pattern:](Day24/Q048.c) |
 | Day 25 | Q049 | Nested Loops without Arrays/Strings | [Write a program to print the following pattern:](Day25/Q049.c) |
 | Day 25 | Q050 | Nested Loops without Arrays/Strings | [Write a program to print the following pattern:](Day25/Q050.c) |
+| Day 26 | Q051 | Nested Loops without Arrays/Strings | [Write a program to print the following pattern:](Day26/Q051.c) |
+| Day 26 | Q052 | Nested Loops without Arrays/Strings | [Write a program to print the following pattern:](Day26/Q052.c) |
+| Day 27 | Q053 | Nested Loops without Arrays/Strings | [Write a program to print the following pattern:](Day27/Q053.c) |
+| Day 27 | Q054 | Nested Loops without Arrays/Strings | [Write a program to print the following pattern:](Day27/Q054.c) |
+| Day 28 | Q055 | Nested Loops without Arrays/Strings | [Write a program to print all the prime numbers from 1 to n.](Day28/Q055.c) |
+| Day 28 | Q056 | Arrays (1D) | [Read and print elements of a one-dimensional array.](Day28/Q056.c) |
+| Day 29 | Q057 | Arrays (1D) | [Find the sum of array elements.](Day29/Q057.c) |
+| Day 29 | Q058 | Arrays (1D) | [Find the maximum and minimum element in an array.](Day29/Q058.c) |
+| Day 30 | Q059 | Arrays (1D) | [Count even and odd numbers in an array.](Day30/Q059.c) |
+| Day 30 | Q060 | Arrays (1D) | [Count positive, negative, and zero elements in an array.](Day30/Q060.c) |
+| Day 31 | Q061 | Arrays (1D) | [Search for an element in an array using linear search.](Day31/Q061.c) |
+| Day 31 | Q062 | Arrays (1D) | [Reverse an array without taking extra space.](Day31/Q062.c) |
+| Day 32 | Q063 | Arrays (1D) | [Merge two arrays.](Day32/Q063.c) |
+| Day 32 | Q064 | Arrays (1D) | [Find the digit that occurs the most times in an integer number.](Day32/Q064.c) |
+| Day 33 | Q065 | Arrays (1D) | [Search in a sorted array using binary search.](Day33/Q065.c) |
+| Day 33 | Q066 | Arrays (1D) | [Insert an element in a sorted array at the appropriate position.](Day33/Q066.c) |
+| Day 34 | Q067 | Arrays (1D) | [Insert an element in an array at a given position.](Day34/Q067.c) |
+| Day 34 | Q068 | Arrays (1D) | [Delete an element from an array.](Day34/Q068.c) |
+| Day 35 | Q069 | Arrays (1D) | [Find the second largest element in an array.](Day35/Q069.c) |
+| Day 35 | Q070 | Arrays (1D) | [Rotate an array to the right by k positions.](Day35/Q070.c) |
+| Day 36 | Q071 | 2D Arrays | [Read and print a matrix.](Day36/Q071.c) |
+| Day 36 | Q072 | 2D Arrays | [Find the sum of all elements in a matrix.](Day36/Q072.c) |
+| Day 37 | Q073 | 2D Arrays | [Find the sum of each row of a matrix and store it in an array.](Day37/Q073.c) |
+| Day 37 | Q074 | 2D Arrays | [Find the transpose of a matrix.](Day37/Q074.c) |
+| Day 38 | Q075 | 2D Arrays | [Add two matrices.](Day38/Q075.c) |
+| Day 38 | Q076 | 2D Arrays | [Check if a matrix is symmetric.](Day38/Q076.c) |
+| Day 39 | Q077 | 2D Arrays | [Check if the elements on the diagonal of a matrix are distinct.](Day39/Q077.c) |
+| Day 39 | Q078 | 2D Arrays | [Find the sum of main diagonal elements for a square matrix.](Day39/Q078.c) |
+| Day 40 | Q079 | 2D Arrays | [Perform diagonal traversal of a matrix.](Day40/Q079.c) |
+| Day 40 | Q080 | 2D Arrays | [Multiply two matrices.](Day40/Q080.c) |
+| Day 41 | Q081 | Strings | [Count characters in a string without using built-in length functions.](Day41/Q081.c) |
+| Day 41 | Q082 | Strings | [Print each character of a string on a new line.](Day41/Q082.c) |
+| Day 42 | Q083 | Strings | [Count vowels and consonants in a string.](Day42/Q083.c) |
+| Day 42 | Q084 | Strings | [Convert a lowercase string to uppercase without using built-in functions.](Day42/Q084.c) |
+| Day 43 | Q085 | Strings | [Reverse a string.](Day43/Q085.c) |
+| Day 43 | Q086 | Strings | [Check if a string is a palindrome.](Day43/Q086.c) |
+| Day 44 | Q087 | Strings | [Count spaces, digits, and special characters in a string.](Day44/Q087.c) |
+| Day 44 | Q088 | Strings | [Replace spaces with hyphens in a string.](Day44/Q088.c) |
+| Day 45 | Q089 | Strings | [Count frequency of a given character in a string.](Day45/Q089.c) |
+| Day 45 | Q090 | Strings | [Toggle case of each character in a string.](Day45/Q090.c) |
+| Day 46 | Q091 | Strings | [Remove all vowels from a string.](Day46/Q091.c) |
+| Day 46 | Q092 | Strings | [Find the first repeating lowercase alphabet in a string.](Day46/Q092.c) |
+| Day 47 | Q093 | Strings | [Check if two strings are anagrams of each other.](Day47/Q093.c) |
+| Day 47 | Q094 | Strings | [Find the longest word in a sentence.](Day47/Q094.c) |
+| Day 48 | Q095 | Strings | [Check if one string is a rotation of another.](Day48/Q095.c) |
+| Day 48 | Q096 | Strings | [Reverse each word in a sentence without changing the word order.](Day48/Q096.c) |
+| Day 49 | Q097 | Strings | [Print the initials of a name.](Day49/Q097.c) |
+| Day 49 | Q098 | Strings | [Print initials of a name with the surname displayed in full.](Day49/Q098.c) |
+| Day 50 | Q099 | Strings | [Change the date format from dd/04/yyyy to dd-Apr-yyyy.](Day50/Q099.c) |
+| Day 50 | Q100 | Strings | [Print all sub-strings of a string.](Day50/Q100.c) |
