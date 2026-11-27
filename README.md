@@ -106,3 +106,28 @@
 | Day 49 | Q098 | Strings | [Print initials of a name with the surname displayed in full.](Day49/Q098.c) |
 | Day 50 | Q099 | Strings | [Change the date format from dd/04/yyyy to dd-Apr-yyyy.](Day50/Q099.c) |
 | Day 50 | Q100 | Strings | [Print all sub-strings of a string.](Day50/Q100.c) |
+| Day 51 | Q101 | Logic Enhancers | [Write a Program to take a sorted array(say nums[]) and an integer (say t...](Day51/Q101.c) |
+| Day 52 | Q102 | Logic Enhancers | [Write a Program to take a sorted array arr[] and an integer x as input, ...](Day52/Q102.c) |
+| Day 53 | Q103 | Logic Enhancers | [Write a Program to take an array of integers as input, calculate the piv...](Day53/Q103.c) |
+| Day 54 | Q104 | Logic Enhancers | [Write a Program to take a positive integer n as input, and find the pivo...](Day54/Q104.c) |
+| Day 55 | Q105 | Logic Enhancers | [Write a program to take an integer array nums of size n, and print the m...](Day55/Q105.c) |
+| Day 56 | Q106 | Logic Enhancers | [Write a program to take an array arr[] of integers as input, the task is...](Day56/Q106.c) |
+| Day 57 | Q107 | Logic Enhancers | [Write a program to take an array arr[] of integers as input, the task is...](Day57/Q107.c) |
+| Day 58 | Q108 | Logic Enhancers | [Write a Program to take an integer array nums. Print an array answer suc...](Day58/Q108.c) |
+| Day 59 | Q109 | Logic Enhancers | [Write a program to take an integer array arr and an integer k as inputs....](Day59/Q109.c) |
+| Day 60 | Q110 | Logic Enhancers | [Write a program to take an integer array arr and an integer k as inputs....](Day60/Q110.c) |
+| Day 61 | Q111 | Logic Enhancers | [Write a program to take an integer array arr and an integer k as inputs....](Day61/Q111.c) |
+| Day 62 | Q112 | Logic Enhancers | [Write a program to take an integer array arr as input. The task is to fi...](Day62/Q112.c) |
+| Day 63 | Q113 | Logic Enhancers | [Write a program to take an integer array arr and an integer k as inputs....](Day63/Q113.c) |
+| Day 64 | Q114 | Logic Enhancers | [Write a program to take a string s as input. The task is to find the len...](Day64/Q114.c) |
+| Day 65 | Q115 | Logic Enhancers | [Write a program to take two strings s and t as inputs (assume all charac...](Day65/Q115.c) |
+| Day 66 | Q116 | Logic Enhancers | [Write a program to take an integer array nums which contains only positi...](Day66/Q116.c) |
+| Day 67 | Q117 | Logic Enhancers | [Write a program to take two sorted arrays of size m and n as input. Merg...](Day67/Q117.c) |
+| Day 68 | Q118 | Logic Enhancers | [Write a program to take an input array of size n. The array should conta...](Day68/Q118.c) |
+| Day 69 | Q119 | Logic Enhancers | [Write a program to take an integer array as input. Only one element will...](Day69/Q119.c) |
+| Day 70 | Q120 | File Handling | [Write a program to take a string input. Change it to sentence case.](Day70/Q120.c) |
+| Day 71 | Q121 | File Handling | [Write a C program that creates a text file named info.txt in write mode....](Day71/Q121.c) |
+| Day 72 | Q122 | File Handling | [Write a C program that opens an existing file (e.g., info.txt) and reads...](Day72/Q122.c) |
+| Day 73 | Q123 | File Handling | [Read a text file and count the total number of characters, words, and li...](Day73/Q123.c) |
+| Day 74 | Q124 | File Handling | [Take two filenames from the user – a source file and a destination file....](Day74/Q124.c) |
+| Day 75 | Q125 | File Handling | [Open an existing file in append mode and allow the user to enter a new l...](Day75/Q125.c) |
