@@ -131,3 +131,28 @@
 | Day 73 | Q123 | File Handling | [Read a text file and count the total number of characters, words, and li...](Day73/Q123.c) |
 | Day 74 | Q124 | File Handling | [Take two filenames from the user – a source file and a destination file....](Day74/Q124.c) |
 | Day 75 | Q125 | File Handling | [Open an existing file in append mode and allow the user to enter a new l...](Day75/Q125.c) |
+| Day 76 | Q126 | File Handling | [Ask the user for a filename. Check if it exists by trying to open it in ...](Day76/Q126.c) |
+| Day 77 | Q127 | File Handling | [Write a program that reads text from input.txt, converts all lowercase l...](Day77/Q127.c) |
+| Day 78 | Q128 | File Handling | [Read a text file and count how many vowels and consonants are in the fil...](Day78/Q128.c) |
+| Day 79 | Q129 | File Handling | [A file numbers.txt contains a list of integers separated by spaces. Read...](Day79/Q129.c) |
+| Day 80 | Q130 | File Handling | [Store multiple student records (name, roll number, marks) into a file us...](Day80/Q130.c) |
+| Day 81 | Q131 | Enum | [Create an enumeration for days (SUNDAY to SATURDAY) and print each day w...](Day81/Q131.c) |
+| Day 82 | Q132 | Enum | [Define an enum for traffic lights (RED, YELLOW, GREEN) and print 'Stop',...](Day82/Q132.c) |
+| Day 83 | Q133 | Enum | [Create an enum for months and print how many days each month has.](Day83/Q133.c) |
+| Day 84 | Q134 | Enum | [Define an enum with SUCCESS, FAILURE, and TIMEOUT, and print messages ac...](Day84/Q134.c) |
+| Day 85 | Q135 | Enum | [Assign explicit values starting from 10 and print them.](Day85/Q135.c) |
+| Day 86 | Q136 | Enum | [Use enum to represent menu choices (ADD, SUBTRACT, MULTIPLY) and perform...](Day86/Q136.c) |
+| Day 87 | Q137 | Enum | [Create an enum for user roles (ADMIN, USER, GUEST) and display messages ...](Day87/Q137.c) |
+| Day 88 | Q138 | Enum | [Print all enum names and integer values using a loop.](Day88/Q138.c) |
+| Day 89 | Q139 | Enum | [Show that enums store integers by printing assigned values.](Day89/Q139.c) |
+| Day 90 | Q140 | Enum | [Define a struct with enum Gender and print person's gender.](Day90/Q140.c) |
+| Day 91 | Q141 | Enum | [Define a structure Student with name, roll_no, and marks, then read and ...](Day91/Q141.c) |
+| Day 92 | Q142 | Enum | [Store details of 5 students in an array of structures and print all.](Day92/Q142.c) |
+| Day 93 | Q143 | Enum | [Find and print the student with the highest marks.](Day93/Q143.c) |
+| Day 94 | Q144 | Enum | [Write a function that accepts a structure as parameter and prints its me...](Day94/Q144.c) |
+| Day 95 | Q145 | Enum | [Return a structure containing top student's details from a function.](Day95/Q145.c) |
+| Day 96 | Q146 | Enum | [Create Employee structure with nested Date structure for joining date an...](Day96/Q146.c) |
+| Day 97 | Q147 | Enum | [Store employee data in a binary file using fwrite() and read using fread().](Day97/Q147.c) |
+| Day 98 | Q148 | Enum | [Take two structs as input and check if they are identical.](Day98/Q148.c) |
+| Day 99 | Q149 | Enum | [Use malloc() to allocate structure memory dynamically and print details.](Day99/Q149.c) |
+| Day 100 | Q150 | Enum | [Use pointer to struct to modify and display data using -> operator.](Day100/Q150.c) |
