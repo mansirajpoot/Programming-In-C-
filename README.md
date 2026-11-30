@@ -156,3 +156,19 @@
 | Day 98 | Q148 | Enum | [Take two structs as input and check if they are identical.](Day98/Q148.c) |
 | Day 99 | Q149 | Enum | [Use malloc() to allocate structure memory dynamically and print details.](Day99/Q149.c) |
 | Day 100 | Q150 | Enum | [Use pointer to struct to modify and display data using -> operator.](Day100/Q150.c) |
+
+## Study Notes
+
+- [01 - C Environment Setup](Notes/01_C_Environment_Setup.md)
+- [02 - Data Types & I/O](Notes/02_Data_Types_and_IO.md)
+- [03 - Operators & Expressions](Notes/03_Operators_and_Expressions.md)
+- [04 - Conditional Statements](Notes/04_Conditional_Statements.md)
+- [05 - Loops & Iterations](Notes/05_Loops_and_Iterations.md)
+- [06 - Functions & Recursion](Notes/06_Functions_and_Recursion.md)
+- [07 - Arrays & Matrices](Notes/07_Arrays_and_Matrices.md)
+- [08 - Strings & Pointers](Notes/08_Strings_and_Pointers.md)
+- [09 - Challenge Roadmap](Notes/09_Challenge_Roadmap.md)
+- [10 - Logic Enhancers Summary](Notes/10_Logic_Enhancers_Patterns.md)
+- [11 - File Handling in C](Notes/11_File_Handling_in_C.md)
+- [12 - Enums & Structures](Notes/12_Enums_and_Structures.md)
+- [Compilation & Testing Guide](Notes/Compilation_and_Testing_Guide.md)
